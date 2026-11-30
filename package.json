@@ -1,0 +1,14 @@
+{
+  "name": "job-portal-workspace",
+  "version": "1.0.0",
+  "description": "Job Portal Platform - Complete Fullstack System",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm run migrate:sqlite",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:server && npm run build:client",
+    "migrate:sqlite": "npm --prefix server run migrate:sqlite"
+  }
+}
